@@ -6,6 +6,9 @@
 
 —
 
+*Read the full [Vindictive Public License, Version 1.0](./VDPL-V1.0.md), including the Schedule of Grievances.*
+
+
 ## Abstract
 
 It has occasionally been observed that a person may simultaneously possess
