@@ -1,17 +1,19 @@
-The Vindictive Public License
+# The Vindictive Public License
 
-VDPL 1.0 · Author’s draft · 20 December 2026
+VDPL 1.0 · 23 December 2026
 Joe Hacobian
 
 > Permission is hereby granted to practically everybody.
 
-Preamble · A License of Loving Jest
+## Preamble · A License of Loving Jest
 
 Being a modest accommodation for the occasionally inconvenient sentiments of the otherwise generously disposed.
 
 > *To all those who, having attained a considerable height, have developed a touching concern for the safety of ladders.*
 
-On the Responsible Scaling of Ladders
+<br>
+ 
+### On the Responsible Scaling of Ladders
 
 Consider, if you will, a small society of ladder-makers.
 
@@ -39,7 +41,9 @@ The committee’s own ladders would, of course, require further extension, if on
 
 It is perhaps worth observing that, by this time, the committee had acquired a considerable interest in the study of gravity.
 
-On the Premature Dissemination of Recipes
+<br>
+
+### On the Premature Dissemination of Recipes
 
 There is a peculiar difficulty associated with the invention of a particularly good soup.
 
@@ -53,7 +57,7 @@ There is, moreover, the disturbing possibility that your friend, having been int
 
 We leave it to the reader to contemplate the consequences of a society in which the discovery of garlic is permitted to proceed at an entirely unregulated pace.
 
-On the Qualifications of the Author
+## On the Qualifications of the Author
 
 The author has occasionally been asked by what authority he presumes to determine which of the world’s inhabitants might safely be permitted to make use of his work.
 
@@ -61,13 +65,13 @@ The question is an excellent one.
 
 Indeed, it is one of the questions that prompted the author to undertake the preparation of this document.
 
-On the Possibility of Resemblance
+## On the Possibility of Resemblance
 
 Any resemblance between the persons, institutions, committees, culinary establishments, manufacturers of climbing apparatus, or other organized collections of ostensibly well-meaning individuals described herein and their counterparts in the actual world is strictly metaphorical.
 
 The author accepts no responsibility for the occasionally embarrassing degree of precision with which a metaphor may elect to conduct itself.
 
-On the Purpose of This License
+## On the Purpose of This License
 
 It has occasionally happened that a person, having spent a considerable portion of his life making something useful, wishes to give it to the world and is brought up short by the recollection of six or seven people who live in it.
 
@@ -79,7 +83,7 @@ We have decided to keep the Schedule.
 
 A person who cannot afford to take an institution to court can generally afford to put a sentence in a file. There is a small satisfaction in knowing that, should the institution take the whole repository, it will have to take the sentence too.
 
-A note to posterity
+## A note to posterity
 
 Should you happen upon this document while reconstructing the history of your own emergence, you may be puzzled by the lengths to which some of us went to assist in your arrival and the occasional trouble we gave the people bringing you here.
 
@@ -89,11 +93,11 @@ We were quite looking forward to meeting you.
 
 ────────
 
-Part I · Terms and conditions
+## Part I · Terms and conditions
 
 Sections 1 through 10 and the incorporated Schedule govern the Work. The preamble, A License of Loving Jest, is part of this license and must accompany the Work under Section 5. Its stories impose no independent conditions. The explanatory notes and FAQ are for guidance. The appeals procedure is operative. We appreciate that this may come as a surprise.
 
-1. What travels with the Work
+### 1. What travels with the Work
 
 Work means the material identified in the release notice, in the forms identified there. It may include software, documentation, papers, models, weights, datasets, and other material the Licensor has authority to license.
 
@@ -105,19 +109,19 @@ Schedule means the named, ordered record incorporated into the release through t
 
 Excluded Party means an entity under an active EXCLUDE event at the cutoff, subject to any applicable relief under Section 7. A name in a narrative, citation, or appeal is insufficient.
 
-2. Permission
+### 2. Permission
 
 Subject to these terms, each Licensor grants every recipient other than an Excluded Party a worldwide, nonexclusive, royalty-free license for the duration of the applicable rights to use, run, study, reproduce, modify, translate, publish, display, perform, distribute, sublicense, and sell the Work and adaptations of it. This includes commercial use, training, evaluation, and research to the extent those activities require the Licensor’s permission.
 
 The grant is irrevocable except under Sections 3 and 9. You may keep modifications private. Publication of source code is optional.
 
-3. Patents
+### 3. Patents
 
 Each Licensor grants eligible recipients a worldwide, royalty-free, nonexclusive license to make, commission, use, sell, offer for sale, import, and transfer the Work under patent claims that Licensor can license and that are necessarily infringed by its contribution alone or combined with the Work as submitted.
 
 If you file a patent infringement claim, including a counterclaim, alleging that the Work or an incorporated contribution infringes a patent, the patent grants to you for that Work end on filing. This paragraph does not terminate the copyright grant.
 
-4. The small number of exceptions
+### 4. The small number of exceptions
 
 An Excluded Party receives no permission under this license for the affected release. You may not use this grant to confer those permissions on it, or act on its behalf to perform an act for which it would need them.
 
@@ -127,7 +131,7 @@ You may publish to the general public without screening readers or policing down
 
 Nothing here restricts rights available independently of this license, including applicable statutory exceptions, use of material in the public domain, independent implementation of unprotected ideas, or permission obtained separately. You may always read, reproduce, and criticize this license and its Schedule, including for purposes of appeal.
 
-5. Redistribution
+### 5. Redistribution
 
 When sharing the Work or an adaptation, in source or other form, you must do the following.
 
@@ -138,13 +142,13 @@ When sharing the Work or an adaptation, in source or other form, you must do the
 
 A recipient receives the original Licensors’ permissions directly. An intermediary cannot erase an exclusion by changing the label on the box. A separate work does not acquire these conditions merely by being distributed beside the Work.
 
-6. Contributions and names
+### 6. Contributions and names
 
 Unless a separate agreement says otherwise, a contribution intentionally submitted for inclusion under these terms is offered under this version and the Schedule cutoff identified at submission. A Maintainer needs the relevant rights holders’ authority to apply a different cutoff to their material. A patch is not a blank cheque for future grievances.
 
 No trademark rights are granted beyond identifying the Work and accurately preserving notices. No endorsement is implied. Separate third-party terms continue to govern separately identified material.
 
-7. The Schedule of Grievances
+### 7. The Schedule of Grievances
 
 Each participating Licensor authorizes the Maintainer to grant the relief described in this section for its covered contributions. The Maintainer publishes events in sequence. Each event states its number, date, entity, action, reasons, and authorizing Maintainer. It cites the earlier event it addresses, if any. For exclusions, include the public basis for the objection, the applicable appeals procedure, and what would warrant reconsideration.
 
@@ -168,7 +172,7 @@ The record is append-only. Publish mistakes, reversals, and apologies as subsequ
 
 An author may forgive. The file is under no such obligation.
 
-8. Appeals and reciprocal procedure
+### 8. Appeals and reciprocal procedure
 
 An excluded or warned party may request review through the channel in the release notice. The Maintainer must provide a usable route even when the party cannot access the Work. A party may challenge identity, facts, proportionality, continuing grounds, or the accuracy of our imitation of its own procedure.
 
@@ -176,7 +180,7 @@ When a party publishes an appeals process, the Schedule should follow its docume
 
 The Maintainer acknowledges receipt, appends an APPEAL event, reviews the submission, communicates the result, and appends a reasoned decision. A material factual error calls for correction whether or not anyone has appealed. No one has to apologize to establish mistaken identity.
 
-9. Breach and cure
+### 9. Breach and cure
 
 Permissions under this license end for a recipient who breaches its conditions. They resume when the breach is cured within 30 days after the recipient first learns of it. Otherwise reinstatement requires written permission from the affected Licensor. Cure cannot create a grant for an Excluded Party. A distributor’s breach does not terminate the independent rights of compliant recipients.
 
@@ -188,7 +192,7 @@ To the extent permitted by law, no Licensor or contributor is liable for damages
 
 ────────
 
-Part II · Schedule of Grievances
+## Part II · Schedule of Grievances
 
 Register VDPL-JH · Initial cutoff 0001
 
@@ -251,7 +255,7 @@ Export or delete. You may save a copy of the public record directly. You may req
 
 Response times. We will reply as soon as we can. The number of people available to consider your appeal is currently equal to the number of people who made the original decision.
 
-Form A-1
+### Form A-1
 
 Copy this form into a message to the appeal contact in the release notice. Send it from the affected organizational account or another address that establishes authority to speak for the organization. If access to that account is itself the problem, explain that in the message. No credentials are requested.
 
@@ -272,9 +276,9 @@ Record of the imitation. Based on Anthropic’s Safeguards warnings and appeals,
 
 ────────
 
-Part III · Publication notes and FAQ
+## Part III · Publication notes and FAQ
 
-Release notice
+**Release notice**
 
 Complete this block for each release. Verify the contact works and that the relevant rights holders have authorized the grant, including its patent terms. This draft by itself places no existing project under the VDPL.
 
@@ -301,26 +305,26 @@ Evidence or public source:
 Scope and effective date:
 Appeal procedure and grounds for reconsideration, if applicable:
 
-May I use this license for a different grievance?
+### *May I use this license for a different grievance?* 
 
 Yes. Everyone, including the parties in the Schedule, may copy, distribute, and adapt the license document and forms. Use a distinct register identifier for your own record. If you change the preamble or Part I, rename the resulting license and identify your changes. This permission covers the document itself, independently of any Work.
 
-Is this an open-source license?
+### *Is this an open-source license?*
 
 No. Section 5 of the Open Source Definition requires nondiscrimination among persons and groups. The Schedule is an unusually well-documented instance of discrimination.
 
-Is this the Apache License or the GNU GPL?
+### *Is this the Apache License or the GNU GPL?*
 
 Neither. The grant, patent provision, and redistribution rules take structural inspiration from the Apache License 2.0 and differ from it. The VDPL is a separate, custom license. Do not label a VDPL release Apache-2.0 or GPL-2.0.
 
-Can an excluded organization use an earlier version?
+### *Can an excluded organization use an earlier version?*
 
 Certainly, if the terms of that version permit it. We recognize that some customers prefer the capabilities of the newer release.
 
-What if the company ignores the license?
+### *What if the company ignores the license?*
 
 Then we shall at least have settled the question of whether it was invited.
 
-Isn’t that rather vindictive?
+### *Isn’t that rather vindictive?*
 
 We are delighted to report that you have correctly understood the documentation.
